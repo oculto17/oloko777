@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz de Heróis</title>
+<meta name="description" content="Um quiz interativo para testar seus conhecimentos sobre heróis">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    color:white;
+    line-height:1.6;
+    padding:20px;
+}
+
+header{
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    color:#00e5ff;
+    text-shadow:0 0 15px #00e5ff;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:1.1rem;
+    margin-top:15px;
+}
+
+header a{
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+header a:hover{
+    background:#1d4ed8;
+}
+
+section{
+    max-width:900px;
+    margin:25px auto;
+    padding:25px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+section:hover{
+    transform:translateY(-5px);
+}
+
+h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="date"],
+textarea,
+select{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    margin-top:10px;
+    margin-bottom:10px;
+    font-size:16px;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    outline:none;
+    box-shadow:0 0 12px #00e5ff;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    margin-right:8px;
+    margin-top:10px;
+    transform:scale(1.2);
+}
+
+img{
+    border-radius:15px;
+    border:3px solid #00e5ff;
+    box-shadow:0 0 20px rgba(0,229,255,.4);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+th{
+    background:#0284c7;
+    padding:15px;
+}
+
+td{
+    padding:12px;
+    background:rgba(255,255,255,.08);
+}
+
+tr:nth-child(even){
+    background:rgba(255,255,255,.03);
+}
+
+details{
+    background:rgba(255,255,255,.08);
+    padding:15px;
+    border-radius:10px;
+}
+
+summary{
+    cursor:pointer;
+    color:#00e5ff;
+    font-weight:bold;
+}
+
+fieldset{
+    border:2px solid #38bdf8;
+    border-radius:15px;
+    padding:20px;
+}
+
+legend{
+    color:#00e5ff;
+    padding:0 10px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#cbd5e1;
+}
+
+.botao{
+    display:block;
+    margin:20px auto;
+    padding:15px 30px;
+    border:none;
+    border-radius:10px;
+    background:#00e5ff;
+    color:black;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.botao:hover{
+    background:white;
+    transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🦸 Quiz de Heróis</h1>
+    <a href="maneiro.html">⬅ Voltar</a>
+    <p>Teste seus conhecimentos sobre quadrinhos e descubra sua pontuação!</p>
+</header>
+
+<main>
+
+<section>
+    <h2>📖 Sobre esse Quiz</h2>
+    <p><strong>Este quiz</strong> foi desenvolvido para testar seus conhecimentos sobre heróis, quadrinhos e cultura geek.</p>
+
+    <p>Você encontrará perguntas de múltipla escolha, texto, datas e muito mais.</p>
+
+    <p>
+        Acrônimos:
+        <abbr title="Detective Comics">DC</abbr> e
+        <abbr title="Marvel Comics">Marvel</abbr>,
+        duas gigantes das HQs.
+    </p>
+</section>
+
+<section>
+    <h2>1️⃣ Qual super-herói foi atingido por um raio e ganhou super velocidade?</h2>
+
+    <input type="radio" id="p1a" name="p1">
+    <label for="p1a">Flash</label><br>
+
+    <input type="radio" id="p1b" name="p1">
+    <label for="p1b">Superman</label><br>
+
+    <input type="radio" id="p1c" name="p1">
+    <label for="p1c">Batman</label><br>
+
+    <input type="radio" id="p1d" name="p1">
+    <label for="p1d">Homem-Aranha</label>
+</section>
+
+<section>
+    <h2>2️⃣ No nome SHAZAM, o que significa cada letra?</h2>
+    <input type="text" placeholder="Digite sua resposta">
+</section>
+
+<section>
+    <h2>3️⃣ Crie uma senha inspirada em um herói</h2>
+    <input type="password" placeholder="Senha">
+</section>
+
+<section>
+    <h2>4️⃣ Em que data foi lançada a primeira HQ do Superman?</h2>
+    <input type="date">
+</section>
+
+<section>
+    <h2>5️⃣ Quais destes heróis pertencem à Marvel?</h2>
+
+    <input type="checkbox" id="m1">
+    <label for="m1">Capitão América</label><br>
+
+    <input type="checkbox" id="m2">
+    <label for="m2">Homem de Ferro</label><br>
+
+    <input type="checkbox" id="m3">
+    <label for="m3">Thor</label><br>
+
+    <input type="checkbox" id="m4">
+    <label for="m4">Hulk</label>
+</section>
+
+<section>
+    <h2>6️⃣ Faça upload de uma imagem de um vilão do Batman</h2>
+    <input type="file">
+</section>
+
+<section>
+    <h2>7️⃣ De onde vêm os poderes do Lanterna Verde?</h2>
+
+    <select>
+        <option>Selecione</option>
+        <option>Anel Verde</option>
+        <option>Mjolnir</option>
+        <option>Excalibur</option>
+    </select>
+</section>
+
+<section>
+    <h2>8️⃣ Qual herói utiliza este símbolo?</h2>
+
+    <figure>
+        <img src="homem aranha.jpg" alt="Símbolo do Homem-Aranha" width="250">
+        <figcaption>Figura 1 - Símbolo de um herói</figcaption>
+    </figure>
+
+    <input type="text" placeholder="Digite sua resposta">
+</section>
+
+<section>
+    <h2>🏆 Tabela de Pontuação</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Pontuação</th>
+                <th>Avaliação</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>0 - 2</td>
+                <td>Não desista! Continue aprendendo.</td>
+            </tr>
+
+            <tr>
+                <td>3 - 4</td>
+                <td>Você está evoluindo!</td>
+            </tr>
+
+            <tr>
+                <td>5 - 7</td>
+                <td>Ótimo conhecimento geek.</td>
+            </tr>
+
+            <tr>
+                <td>8</td>
+                <td>Perfeito! Você é um especialista.</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section>
+    <h2>✅ Verifique suas Respostas</h2>
+
+    <details>
+        <summary>Clique para visualizar</summary>
+
+        <ol>
+            <li>Flash</li>
+            <li>
+                Salomão, Hércules, Atlas, Zeus,
+                Aquiles e Mercúrio.
+            </li>
+            <li>Batman123</li>
+            <li>18/04/1938</li>
+            <li>Capitão América, Homem de Ferro, Thor e Hulk</li>
+            <li>Imagem de um vilão do Batman</li>
+            <li>Anel Verde</li>
+            <li>Homem-Aranha</li>
+        </ol>
+    </details>
+</section>
+
+<section>
+    <h2>💬 Feedback</h2>
+
+    <fieldset>
+
+        <legend>Informações de Contato</legend>
+
+        <label>Nome:</label>
+        <input type="text">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Comentários:</label>
+
+        <textarea rows="5" placeholder="Digite seu comentário..."></textarea>
+
+    </fieldset>
+
+    <button class="botao">Enviar Feedback</button>
+
+</section>
+
+</main>
+
+<footer>
+    <p>© Quiz de Super-Heróis - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
+```
